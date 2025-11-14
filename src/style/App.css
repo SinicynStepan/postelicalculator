@@ -1,0 +1,71 @@
+.App {
+  position: relative;
+  display: flex;
+  width: 100%;
+  max-width: 2000px;
+  margin: 100px auto;
+  border-radius: 20px;
+  /* height: calc(100dvh - (2 * 100px)); */
+  height: 1200px;
+  justify-content: center;
+  align-items: center;
+
+  background-color: #cea4a4;
+}
+
+
+.prev-button, .next-button {
+  position: absolute;
+  display: flex;
+  width: 250px;
+  height: 40px;
+  border-radius: 10px;
+
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+
+  color: black;
+  font-size: 18px;
+  font-weight: 500;
+
+
+  border: 2px solid rgb(149, 120, 120);
+}
+.prev-button:active, .next-button:active {
+  border: 2px solid rgb(0, 0, 0);
+}
+.prev-button {
+  top: 20px;
+  left: 20px;
+}
+.next-button {
+  top: 20px;
+  right: 20px; 
+}
+
+.arrow {
+  width: 25px;
+  height: 25px;
+  padding: 0;
+  margin: 0;
+}
+.a-next {
+  margin-right: -10px;
+}
+.a-prev {
+  margin-left: -10px;
+}
+
+.App_container {
+  width: 80%;
+  height: 80%;
+  border-radius: 20px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+
+  background-color: #183400;
+}
